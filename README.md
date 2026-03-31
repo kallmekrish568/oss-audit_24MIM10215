@@ -4,7 +4,7 @@
 | Field | Details |
 |-------|---------|
 | **Student Name** | Krishna Shukla |
-| **Registration Number** | Krishna Shukla |
+| **Registration Number** | 24MIM10215 |
 | **Chosen Software** | Python |
 | **Course** | Open Source Software — NGMC |
 
